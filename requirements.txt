@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+Pillow
+einops
+faiss-cpu
+numpy
+tqdm
+open-clip-torch
+tensorboard
+wandb
